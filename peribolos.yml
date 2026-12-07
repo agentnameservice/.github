@@ -1,6 +1,21 @@
 orgs:
   agentnameservice:
     teams:
+      ans-connectors-maintainers:
+        description: 'ANS governance roster: repository Maintainers'
+        maintainers:
+          - csnitker-godaddy
+          - kantorcodes
+          - kperry-godaddy
+        privacy: closed
+        repos:
+          ans-connectors: write
+      ans-connectors-reviewers:
+        description: 'ANS governance roster: repository Reviewers'
+        members: []
+        privacy: closed
+        repos:
+          ans-connectors: write
       ans-gateway-auth-maintainers:
         description: 'ANS governance roster: repository Maintainers'
         maintainers:
@@ -46,6 +61,21 @@ orgs:
         privacy: closed
         repos:
           ans: write
+      awesome-ans-maintainers:
+        description: 'ANS governance roster: repository Maintainers'
+        maintainers:
+          - csnitker-godaddy
+          - kantorcodes
+          - kperry-godaddy
+        privacy: closed
+        repos:
+          awesome-ans: write
+      awesome-ans-reviewers:
+        description: 'ANS governance roster: repository Reviewers'
+        members: []
+        privacy: closed
+        repos:
+          awesome-ans: write
       sdk-go-maintainers:
         description: 'ANS governance roster: repository Maintainers'
         maintainers:
@@ -150,12 +180,14 @@ orgs:
         repos:
           agent-trust-discovery: write
           ans: write
+          ans-connectors: write
           ans-gateway-auth: write
           ans-openshell: write
           ans-spec: write
           ans-sdk-go: write
           ans-sdk-java: write
           ans-sdk-rust: write
+          awesome-ans: write
           governance: write
           trust-index-spec: write
         members:
@@ -171,10 +203,12 @@ orgs:
           .github: write
           agent-trust-discovery: write
           ans: write
+          ans-connectors: write
           ans-gateway-auth: write
           ans-openshell: write
           ans-spec: write
           ans-sdk-go: write
           ans-sdk-java: write
           ans-sdk-rust: write
+          awesome-ans: write
           trust-index-spec: write
