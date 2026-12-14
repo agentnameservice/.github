@@ -12,7 +12,9 @@ orgs:
           ans-connectors: write
       ans-connectors-reviewers:
         description: 'ANS governance roster: repository Reviewers'
-        members: []
+        members:
+          - internet-dot
+          - HGraphPunks
         privacy: closed
         repos:
           ans-connectors: write
@@ -72,7 +74,9 @@ orgs:
           awesome-ans: write
       awesome-ans-reviewers:
         description: 'ANS governance roster: repository Reviewers'
-        members: []
+        members:
+          - internet-dot
+          - HGraphPunks
         privacy: closed
         repos:
           awesome-ans: write
